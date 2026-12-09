@@ -116,11 +116,11 @@ function mimeFromExt(filename: string): string {
 
 export class NetlifyBlobsStorageDriver implements StorageDriver {
   private dbStore() {
-    return getStore({ name: DB_STORE_NAME, consistency: 'strong' });
+    return getStore({ name: DB_STORE_NAME, consistency: 'eventual' });
   }
 
   private uploadsStore() {
-    return getStore({ name: UPLOADS_STORE_NAME, consistency: 'strong' });
+    return getStore({ name: UPLOADS_STORE_NAME, consistency: 'eventual' });
   }
 
   private async loadState(): Promise<BlobDatabaseState> {
