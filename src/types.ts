@@ -136,8 +136,8 @@ export const DELIVERY_ZONES: DeliveryZoneOption[] = [
 
 export const FREE_DELIVERY_THRESHOLD_FCFA = 25000;
 
-export const WHATSAPP_NUMBER = '2290144216699';
-export const WHATSAPP_DISPLAY = '+229 0144216699';
+export const WHATSAPP_NUMBER = '2290144211896';
+export const WHATSAPP_DISPLAY = '+229 0144211896';
 export const MOMO_NUMBER = '2290196216699';
 export const MOMO_DISPLAY = '+229 0196216699';
 export const CONTACT_EMAIL = 'creteroyale@gmail.com';
